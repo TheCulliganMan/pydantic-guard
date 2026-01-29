@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: pydantic-guard
+        name: Enforce Pydantic models over dicts
+        entry: pydantic-guard
+        language: python
+        types: [python]
