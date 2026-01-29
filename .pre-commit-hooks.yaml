@@ -1,0 +1,7 @@
+- id: pydantic-guard
+  name: Enforce Pydantic models over dicts
+  description: "Lints Python code to enforce Pydantic models over dict/TypedDict usage."
+  entry: pydantic-guard
+  language: python
+  types: [python]
+  pass_filenames: true

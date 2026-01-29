@@ -1,0 +1,32 @@
+[project]
+name = "pydantic-guard"
+version = "0.1.0"
+description = "Opinionated linter enforcing Pydantic models over dict/TypedDict usage"
+readme = "README.md"
+authors = [
+    { name = "TheCulliganMan", email = "pypi@theculligan.men" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pydantic-guard = "pydantic_guard.__main__:main"
+
+[tool.uv]
+package = true
+
+[tool.pydantic-guard]
+# Optional configuration:
+# exclude = ["**/tests/**", "**/migrations/**"]
+# ignore = ["PG002"]
+# respect-default-excludes = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.7.1",
+]

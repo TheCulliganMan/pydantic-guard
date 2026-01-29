@@ -1,0 +1,29 @@
+site_name: pydantic-guard
+site_description: Opinionated linter enforcing Pydantic models over dict/TypedDict usage.
+site_url: https://theculliganman.github.io/pydantic-guard/
+repo_url: https://github.com/TheCulliganMan/pydantic-guard
+repo_name: TheCulliganMan/pydantic-guard
+
+nav:
+  - Home: index.md
+  - Usage: usage.md
+  - Configuration: configuration.md
+  - Rules: rules.md
+  - Development: development.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.top
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.highlight
+
+plugins:
+  - search
